@@ -97,7 +97,7 @@
     },
     "0laikkf92i": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement Project Manager",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-16T00:00:00.000Z"
     },
     "0ljaoh7iwp": {
@@ -192,7 +192,7 @@
     },
     "1739b15dnx": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement Engineer - Crewe",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-16T00:00:00.000Z"
     },
     "19v7nkchf5": {
@@ -277,7 +277,7 @@
     },
     "1s0ykgtj6h": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement Mechanical Engineer",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-16T00:00:00.000Z"
     },
     "1ujyz3wk64": {
@@ -332,7 +332,7 @@
     },
     "29w3vzeyip": {
       "label": "IBM - Software Developer Intern 2027 (12 month Placement)",
-      "opened": false,
+      "opened": true,
       "openingDate": "2026-12-03T00:00:00.000Z"
     },
     "2a3s9ucqny": {
@@ -447,7 +447,7 @@
     },
     "3ey995d1sr": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement Consultant - Intelligent Mobility ",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-16T00:00:00.000Z"
     },
     "3iaj1f7jjo": {
@@ -2382,7 +2382,7 @@
     },
     "e38iefqjcc": {
       "label": "Qube RT - 2027 \u2013 Placement Year Internship, Networks Site Reliability Engineer",
-      "opened": false,
+      "opened": true,
       "openingDate": "2026-12-03T00:00:00.000Z"
     },
     "e4p8vwb4cs": {
@@ -2567,7 +2567,7 @@
     },
     "eubm6dkzuo": {
       "label": "Aon - Industrial Placement Programme 2027 - Actuarial Consulting",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-09T00:00:00.000Z"
     },
     "eukawvuj14": {
@@ -2852,7 +2852,7 @@
     },
     "fvtquvfy51": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement Environmental Scientist",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-16T00:00:00.000Z"
     },
     "fxqfvhew6r": {
@@ -3077,7 +3077,7 @@
     },
     "guul6zy23l": {
       "label": "Mercedes AMG HPP - Facilities Engineering Placement",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
     "gvzarnsb2v": {
@@ -3682,7 +3682,7 @@
     },
     "jgelvxk75m": {
       "label": "Mercedes AMG HPP - Engine Build Placement",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
     "jgmnczvxcq": {
@@ -5262,7 +5262,7 @@
     },
     "pw4qmcr7tx": {
       "label": "AtkinsR\u00e9alis - Software Engineering Industrial Year Placement",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-17T00:00:00.000Z"
     },
     "pw5zh8qxa9": {
@@ -5317,7 +5317,7 @@
     },
     "pzqjyzrd5u": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement Consultant - Asset Management",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-16T00:00:00.000Z"
     },
     "q0aez1lnps": {
@@ -5462,7 +5462,7 @@
     },
     "qe0wbxt6sq": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement Process Engineer",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-16T00:00:00.000Z"
     },
     "qe9ovud76c": {
@@ -6257,7 +6257,7 @@
     },
     "tkpvuom10m": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement Civil Engineer",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-16T00:00:00.000Z"
     },
     "tm7z0aqoos": {
@@ -6557,7 +6557,7 @@
     },
     "uqos5zt10b": {
       "label": "Mercedes AMG HPP - Manufacturing Scheduling Placement",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
     "urdgjr1kcw": {
@@ -6772,7 +6772,7 @@
     },
     "vorgq3vhh4": {
       "label": "Mercedes AMG HPP - Quality Engineering Placement",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
     "vp8jb2wqwn": {
@@ -6867,7 +6867,7 @@
     },
     "vy75uy41ka": {
       "label": "Mercedes AMG HPP - ERS Quality Engineering Placement",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
     "vzrtla1omt": {
@@ -7082,7 +7082,7 @@
     },
     "wvuw50zmkp": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement - Waste Manager - Decommissioning",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-16T00:00:00.000Z"
     },
     "wyx50ghfrt": {
@@ -7647,7 +7647,7 @@
     },
     "zee1jcj1gd": {
       "label": "Mercedes AMG HPP - Build Systems Placement",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
     "zexnni1ecq": {
