@@ -277,7 +277,7 @@
     },
     "1pvmfa8bwo": {
       "label": "Eurazeo - Internship - Private Debt Direct Lending - Q4 2026",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-10T00:00:00.000Z"
     },
     "1qktvv42ef": {
@@ -322,7 +322,7 @@
     },
     "21frf3ulx1": {
       "label": "Glencore - 2027 Industrial Placement Programme \u2013 Asset Management and ERM",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-19T00:00:00.000Z"
     },
     "21r0525phu": {
@@ -347,13 +347,18 @@
     },
     "29w3vzeyip": {
       "label": "IBM - Software Developer Intern 2027 (12 month Placement)",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-12-03T00:00:00.000Z"
     },
     "2a3s9ucqny": {
       "label": "JLR - Placement Engineering Programme 2027",
       "opened": false,
       "openingDate": null
+    },
+    "2cp3hx6aew": {
+      "label": "Seagate Technology - Industrial Engineering Intern (Wafer Operations and Technology Planning)",
+      "opened": true,
+      "openingDate": "2026-12-07T00:00:00.000Z"
     },
     "2ercpl4l88": {
       "label": "PA Consulting - 2027 Industrial Placement - Digital (Digital & Data) - Bristol",
@@ -482,7 +487,7 @@
     },
     "3p96ymfw33": {
       "label": "Evercore - Off-Cycle Internship Programme \u2013 Private Capital Advisory \u2013 LP Advisory",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-18T00:00:00.000Z"
     },
     "3pfyjpdyvq": {
@@ -617,7 +622,7 @@
     },
     "4h9spvkg3q": {
       "label": "MCF Corporate Finance - Internship M&A",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-12-04T00:00:00.000Z"
     },
     "4jqckkshzi": {
@@ -634,6 +639,11 @@
       "label": "Evercore - Off Cycle Internship - Strategic, Defense and Shareholder Advisory",
       "opened": true,
       "openingDate": "2026-11-16T00:00:00.000Z"
+    },
+    "4lgzh1qtts": {
+      "label": "Everoze - Renewable Energy Internship (1 year placement)",
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "4lx7lckf3i": {
       "label": "AtkinsR\u00e9alis - Industrial Year Placement Asset Engineer - Networks and Drainage Solutions",
@@ -712,7 +722,7 @@
     },
     "4ymk2v33mm": {
       "label": "Antin Infrastructure Partners - Investment | Internship | London",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-30T00:00:00.000Z"
     },
     "4zdey6k3rl": {
@@ -744,6 +754,11 @@
       "label": "Balyasny Asset Management - Quantitative Analyst, Commodities (Seasonal Internship)",
       "opened": false,
       "openingDate": "2026-08-12T00:00:00.000Z"
+    },
+    "57d2zr17f5": {
+      "label": "Ardian - Secondaries & Primaries Intern - March 2027",
+      "opened": true,
+      "openingDate": "2026-12-08T00:00:00.000Z"
     },
     "59plawhhcy": {
       "label": "TWI - 2027 Intern Engineer",
@@ -847,7 +862,7 @@
     },
     "637jpcz8t7": {
       "label": "Moelis & Co - 2027 Investment Banking Spring Insight",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-12-04T00:00:00.000Z"
     },
     "638x95nhqp": {
@@ -1022,13 +1037,18 @@
     },
     "7gnqc5ms42": {
       "label": "Allianz Insurance - Intern Infrastructure Debt - Investment Team",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "7igtsa3gui": {
       "label": "Equinor - Equinor Intern Programme 2027",
       "opened": false,
       "openingDate": null
+    },
+    "7itw28fku0": {
+      "label": "Seagate Technology - Manufacturing Execution Systems Intern",
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "7ju5xzdvrz": {
       "label": "J.P. Morgan - 2027 Quantitative Research Markets Analyst Program \u2013 Off-Cycle Internship",
@@ -1057,7 +1077,7 @@
     },
     "7nd6blcclw": {
       "label": "Canaccord Genuity - IB Advisory Off-Cycle Internship Programme 2027",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-14T00:00:00.000Z"
     },
     "7pv7moo7dg": {
@@ -1085,6 +1105,11 @@
       "opened": false,
       "openingDate": null
     },
+    "7vtxebw61y": {
+      "label": "Raymond James - M&A Off-Cycle Internship March 2027 - June 2027",
+      "opened": true,
+      "openingDate": "2026-12-08T00:00:00.000Z"
+    },
     "7xm0r1gpod": {
       "label": "ConocoPhillips - 2027 Intern Engineer",
       "opened": false,
@@ -1107,7 +1132,7 @@
     },
     "80kinhg554": {
       "label": "Morgan Stanley - 2027 Financial Resources & Strategy Industrial Placement Programme",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-09-07T00:00:00.000Z"
     },
     "80yd5z8wul": {
@@ -1267,7 +1292,7 @@
     },
     "8vos1tu4sw": {
       "label": "Morgan Stanley - 2027 Off-cycle Internship - Real Estate Investing",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-13T00:00:00.000Z"
     },
     "8ydi7doaxa": {
@@ -1372,7 +1397,7 @@
     },
     "9jswczufz5": {
       "label": "Morgan Stanley - 2027 Investment Management Off-cycle Internship \u2013 Fixed Income",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-10T00:00:00.000Z"
     },
     "9mijs3tfuv": {
@@ -1382,13 +1407,18 @@
     },
     "9mrgo81l1k": {
       "label": "Morgan Stanley - 2027 ISG Central Risk Industrial Placement Programme",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-09-07T00:00:00.000Z"
     },
     "9mxnar2pc1": {
       "label": "Permira - Intern, Investment Professional, Technology",
       "opened": false,
       "openingDate": "2026-07-13T00:00:00.000Z"
+    },
+    "9nfopnxd0k": {
+      "label": "Astorg - Private Equity Internship - MidCap Healthcare",
+      "opened": true,
+      "openingDate": "2026-12-08T00:00:00.000Z"
     },
     "9p44sdjedn": {
       "label": "Fortescue - Industrial Placement (2027-2028) - Software",
@@ -1482,7 +1512,7 @@
     },
     "a7krohjjf1": {
       "label": "Citi - Equity Capital Markets, Placement Analyst, 2027",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-09-11T00:00:00.000Z"
     },
     "a9imqf6ysv": {
@@ -1562,7 +1592,7 @@
     },
     "ajner7sc27": {
       "label": "Astorg - Private Equity Internship - MidCap Business Services",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-05T00:00:00.000Z"
     },
     "an0gidz0oo": {
@@ -1681,9 +1711,9 @@
       "openingDate": "2026-04-20T00:00:00.000Z"
     },
     "b580ln7q0a": {
-      "label": "Capula Investment Management - Discover Capula - Insight Day",
-      "opened": false,
-      "openingDate": null
+      "label": "Capula Investment Management - Discover Capula - London",
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "b6n2tmmxxv": {
       "label": "British Land - British Land, Insight Programme",
@@ -1697,7 +1727,7 @@
     },
     "b9hmme5fhi": {
       "label": "HSBC - Sheffield Tech Insight Programme",
-      "opened": false,
+      "opened": true,
       "openingDate": "2026-11-07T00:00:00.000Z"
     },
     "b9jy9a6ent": {
@@ -2065,6 +2095,11 @@
       "opened": false,
       "openingDate": "2026-05-06T00:00:00.000Z"
     },
+    "ctex32t862": {
+      "label": "Knight Frank - Opening Doors to Property",
+      "opened": true,
+      "openingDate": "2026-12-07T00:00:00.000Z"
+    },
     "cue5fb5xns": {
       "label": "Wellington Management - 2027 Industrial Placement Internship Programme",
       "opened": false,
@@ -2082,7 +2117,7 @@
     },
     "cvqas2ct7k": {
       "label": "Morgan Stanley - 2027 Sales and Trading Off-Cycle Internship",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-09-08T00:00:00.000Z"
     },
     "cwk059lzgt": {
@@ -2532,7 +2567,7 @@
     },
     "ejpksofeca": {
       "label": "Morningstar - Indexes Derivatives Sales Intern",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-11T00:00:00.000Z"
     },
     "ek67vjyyo7": {
@@ -2707,7 +2742,7 @@
     },
     "f3giyljk33": {
       "label": "Cairneagle - Intern",
-      "opened": true,
+      "opened": false,
       "openingDate": "2025-05-01T00:00:00.000Z"
     },
     "f3pwbuuqmz": {
@@ -2792,7 +2827,7 @@
     },
     "fk16iqn1wn": {
       "label": "Lendable - Credit Analyst Intern (Jan 2027)",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-03T00:00:00.000Z"
     },
     "fk88bz7k34": {
@@ -2894,6 +2929,11 @@
       "label": "Viridien - Placement Engineer 2027",
       "opened": false,
       "openingDate": null
+    },
+    "fuv5egxqw6": {
+      "label": "Allianz Global Investors - Intern - Infrastructure Direct",
+      "opened": true,
+      "openingDate": "2026-12-04T00:00:00.000Z"
     },
     "fv9cgjikyq": {
       "label": "South Wales Police - Year-Long Internship",
@@ -3017,7 +3057,7 @@
     },
     "gc6mvcur41": {
       "label": "Engelhart - Data Engineer Intern (sandwich placement year)",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-12-01T00:00:00.000Z"
     },
     "gcm0imka4c": {
@@ -3177,8 +3217,8 @@
     },
     "h8f69ersb1": {
       "label": "Holiday Extras - Software Engineer Industrial Placement 2027",
-      "opened": false,
-      "openingDate": null
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "h9lx21t7fd": {
       "label": "Scotiabank - 2027 UK Audit Summer Internship",
@@ -3387,7 +3427,7 @@
     },
     "hyjlm5po26": {
       "label": "D.E. Shaw - Systems Administrator Industry Placement Year",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-06-01T00:00:00.000Z"
     },
     "hyt2ot2izo": {
@@ -3687,7 +3727,7 @@
     },
     "j53vy4vnlx": {
       "label": "iwoca - M&A Intern",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-08T00:00:00.000Z"
     },
     "j5alaquc5r": {
@@ -3767,7 +3807,7 @@
     },
     "jlj3k4u52b": {
       "label": "Morgan Stanley - 2027 Off-Cycle Internship \u2013 Global Sales, Consultant Relations",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-10T00:00:00.000Z"
     },
     "jlq03oblow": {
@@ -4034,6 +4074,11 @@
       "label": "Siemens Energy - Siemens Energy Intern Programme 2027",
       "opened": false,
       "openingDate": null
+    },
+    "kk9nw6su0f": {
+      "label": "Fiduciam - Real Estate Finance Analyst \u2013 Internship",
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "klxl2krrbg": {
       "label": "TPP - Technical Engineer Placement Year",
@@ -4392,7 +4437,7 @@
     },
     "m32qho65zd": {
       "label": "Morgan Stanley - 2027 Operations Off-Cycle Analyst Programme",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-14T00:00:00.000Z"
     },
     "m3ely3lg3n": {
@@ -4667,7 +4712,7 @@
     },
     "nje8dentha": {
       "label": "Natixis - Intern - Financing Operations Agency & Solutions",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-04T00:00:00.000Z"
     },
     "nk0yg6gglq": {
@@ -4697,7 +4742,7 @@
     },
     "nnsnz73mbl": {
       "label": "Aries Global - Investment Intern",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-03T00:00:00.000Z"
     },
     "nntn3sumae": {
@@ -4751,9 +4796,9 @@
       "openingDate": null
     },
     "nte49219o5": {
-      "label": "RBC Capital Markets - Investment Banking: Data Analytics Industrial Placement",
-      "opened": false,
-      "openingDate": null
+      "label": "RBC Capital Markets - Investment Banking: 2027 Data Analytics Placement Analyst",
+      "opened": true,
+      "openingDate": "2026-12-06T00:00:00.000Z"
     },
     "ntm0zy5asn": {
       "label": "Allianz Global Investors - Intern Investment Specialist Private Markets",
@@ -4836,9 +4881,9 @@
       "openingDate": null
     },
     "o2p52ah9pt": {
-      "label": "Houlihan Lokey - 2027 Black Heritage Investment Banking Insight",
-      "opened": false,
-      "openingDate": null
+      "label": "Houlihan Lokey - 2027 Black Heritage M&A Insight Day",
+      "opened": true,
+      "openingDate": "2026-12-08T00:00:00.000Z"
     },
     "o3a1o226t2": {
       "label": "Arm - Quality & Reliability Engineering Intern",
@@ -5200,6 +5245,11 @@
       "opened": false,
       "openingDate": "2026-09-06T00:00:00.000Z"
     },
+    "phagqm50eh": {
+      "label": "Seagate Technology - IT Intern",
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
+    },
     "pipmny14fu": {
       "label": "National Bank of Canada - Markets Internship",
       "opened": false,
@@ -5437,7 +5487,7 @@
     },
     "q506q7skiz": {
       "label": "Optiver - FutureFocus: Quants 2027",
-      "opened": false,
+      "opened": true,
       "openingDate": "2026-09-26T00:00:00.000Z"
     },
     "q5m7usj0jo": {
@@ -5629,6 +5679,11 @@
       "label": "Rothschild & Co. - 2027 Women's Horizon Insight Programme",
       "opened": false,
       "openingDate": "2026-09-29T00:00:00.000Z"
+    },
+    "qoa0y1pvfz": {
+      "label": "Seagate Technology - End User Support IT Intern",
+      "opened": true,
+      "openingDate": "2026-12-04T00:00:00.000Z"
     },
     "qodmk6xrfc": {
       "label": "Perella Weinberg Partners - 2027 Advisory Prep Programme",
@@ -5902,7 +5957,7 @@
     },
     "rphr2xk51x": {
       "label": "Citi - Debt Capital Markets, Placement Analyst, 2027",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-23T00:00:00.000Z"
     },
     "rptns9082c": {
@@ -5964,6 +6019,11 @@
       "label": "LGT Capital Partners - Private Equity Off-Cycle Internship \u2013 Investment Team (Capital Solutions)",
       "opened": false,
       "openingDate": "2026-10-01T00:00:00.000Z"
+    },
+    "rwmwyynhgo": {
+      "label": "Seagate Technology - Manufacturing Engineering Intern",
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "rxujrxngi3": {
       "label": "NSG Environmental - Placement Engineer 2027",
@@ -6030,6 +6090,11 @@
       "opened": false,
       "openingDate": null
     },
+    "s7hveq3d2b": {
+      "label": "Caterpillar - Information Technology - 12 Month Placement Scheme",
+      "opened": true,
+      "openingDate": "2026-12-07T00:00:00.000Z"
+    },
     "s7ow428d7r": {
       "label": "Direct Soccer - Technology Internship (12 Months)",
       "opened": false,
@@ -6077,7 +6142,7 @@
     },
     "sbm813qax5": {
       "label": "Benefact Group - Actuarial Undergraduate Placement",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-16T00:00:00.000Z"
     },
     "sbtjzp3l5f": {
@@ -6159,6 +6224,11 @@
       "label": "BNP Paribas - Long Term Internship 2026",
       "opened": false,
       "openingDate": "2026-02-13T00:00:00.000Z"
+    },
+    "sqeppod4qo": {
+      "label": "Seagate Technology - Finance Intern - Global Accounting",
+      "opened": true,
+      "openingDate": "2026-12-04T00:00:00.000Z"
     },
     "sqj6bngrjn": {
       "label": "Bosch - IT Support Specialist Intern",
@@ -6586,9 +6656,9 @@
       "openingDate": null
     },
     "ukw6pg5m8e": {
-      "label": "HM Land Registry - IT Ops Student Placement",
-      "opened": false,
-      "openingDate": null
+      "label": "HM Land Registry - Student Placement - Junior Software Developer",
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "uls6sy42p3": {
       "label": "Immunocore - Year in Industry Placement | Data Sciences",
@@ -6637,13 +6707,18 @@
     },
     "urdkthu5lh": {
       "label": "OakNorth - Intern - Ventures",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-11-18T00:00:00.000Z"
     },
     "urjy0237mx": {
       "label": "Wessex Water - Wessex Water Intern Scheme 2027",
       "opened": false,
       "openingDate": null
+    },
+    "urpxbkoyfr": {
+      "label": "Mountain Warehouse - Software Developer \u2013 Year in Industry Placement Year 2027/28",
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "us1dxxklr4": {
       "label": "Natixis - Internship - UK Banks, AM & IPS Coverage",
@@ -7112,7 +7187,7 @@
     },
     "wlbbhzybny": {
       "label": "Glencore - 2027 Industrial Placement Programme \u2013 Environmental Products",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-18T00:00:00.000Z"
     },
     "wm6l0zymsy": {
@@ -7255,10 +7330,20 @@
       "opened": false,
       "openingDate": null
     },
+    "x8j02qewjm": {
+      "label": "Partners Group - Intern - Liquid Credit Research (6-12 months)",
+      "opened": true,
+      "openingDate": "2026-12-10T00:00:00.000Z"
+    },
     "x9ajqxzchs": {
       "label": "Verisk - 2027 | Year Long Internship Program | DA Engineer",
       "opened": false,
       "openingDate": null
+    },
+    "xbjrto3r9n": {
+      "label": "CFC - Technology Industrial Placement - 2027",
+      "opened": false,
+      "openingDate": "2026-12-15T00:00:00.000Z"
     },
     "xblnqut0ue": {
       "label": "Pacific Life Re - Actuarial Placement Year - September 2027 Start",
@@ -7297,8 +7382,8 @@
     },
     "xfb4hs28th": {
       "label": "Keysight - Software Development Placement",
-      "opened": false,
-      "openingDate": null
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "xfmxgo00wh": {
       "label": "Bouygues - Engineering Intern 2027",
@@ -7377,7 +7462,7 @@
     },
     "xn49w4d0so": {
       "label": "HSBC - Women in Technology - Insight Programme",
-      "opened": false,
+      "opened": true,
       "openingDate": "2026-11-07T00:00:00.000Z"
     },
     "xnkntq9es3": {
@@ -7515,6 +7600,11 @@
       "opened": false,
       "openingDate": "2026-10-22T00:00:00.000Z"
     },
+    "ydjgi8j3l1": {
+      "label": "Winthrop Technologies - Winthrop Technologies: Engineering Internship Programme 2027",
+      "opened": true,
+      "openingDate": "2026-12-07T00:00:00.000Z"
+    },
     "ye2myllwy5": {
       "label": "Coca Cola - Coca-Cola Ignite Intern \u2013 Finance",
       "opened": false,
@@ -7537,7 +7627,7 @@
     },
     "ygiq0weolq": {
       "label": "Cr\u00e9dit Agricole - 12 Month Internship - EIG Portfolio Management",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
     "yilmrjx2jk": {
@@ -7587,7 +7677,7 @@
     },
     "ymc33li3ty": {
       "label": "KKR - 2027 Off Cycle Intern - Private Equity - Global Impact",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-28T00:00:00.000Z"
     },
     "ymj7q31y1x": {
@@ -7653,7 +7743,7 @@
     "yyx3r7tvs3": {
       "label": "Taylor Hobson - Student Placement - Software Engineer",
       "opened": false,
-      "openingDate": null
+      "openingDate": "2026-12-14T00:00:00.000Z"
     },
     "yzxzlmylep": {
       "label": "EBRD - Intern",
@@ -7730,6 +7820,11 @@
       "opened": false,
       "openingDate": "2025-06-23T00:00:00.000Z"
     },
+    "ze5z14mgb4": {
+      "label": "CFC - Cyber Security Industrial Placement - 2027",
+      "opened": true,
+      "openingDate": "2026-12-11T00:00:00.000Z"
+    },
     "zee1jcj1gd": {
       "label": "Mercedes AMG HPP - Build Systems Placement",
       "opened": false,
@@ -7754,6 +7849,11 @@
       "label": "Farrans Construction - 2027 Intern Engineer",
       "opened": false,
       "openingDate": null
+    },
+    "zjux703elh": {
+      "label": "Seagate Technology - AI Machine Learning Intern",
+      "opened": false,
+      "openingDate": "2026-12-14T00:00:00.000Z"
     },
     "zkmvce6qi9": {
       "label": "BMW - 2027 Placement Year",
@@ -7824,6 +7924,11 @@
       "label": "Nomura - 2027 - Information Technology - Industrial Placement",
       "opened": false,
       "openingDate": "2026-09-03T00:00:00.000Z"
+    },
+    "zts07yf1z3": {
+      "label": "J.P. Morgan - 2027 \u2013 Equity Research \u2013 Off-Cycle Internship Program (March-May)",
+      "opened": true,
+      "openingDate": "2026-12-09T00:00:00.000Z"
     },
     "zwbpm9lhy7": {
       "label": "Willmott Dixon - Willmott Dixon Intern Programme 2027",
