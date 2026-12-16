@@ -2550,6 +2550,11 @@
       "opened": false,
       "openingDate": null
     },
+    "eegcjbz1ln": {
+      "label": "AMETEK, Inc. - Student Placement - Mechanical/Manufacturing Engineer (Manufacturing Department)",
+      "opened": true,
+      "openingDate": "2026-12-15T00:00:00.000Z"
+    },
     "eg9sif0fpp": {
       "label": "ExxonMobil - Industrial Placement - Global Trading",
       "opened": false,
@@ -2712,8 +2717,8 @@
     },
     "ey73om0f2d": {
       "label": "DRW - Discover DRW",
-      "opened": false,
-      "openingDate": null
+      "opened": true,
+      "openingDate": "2026-12-14T00:00:00.000Z"
     },
     "eynmrahrqq": {
       "label": "John Crane - Placement Engineer 2027",
@@ -4372,8 +4377,8 @@
     },
     "llhzug8r7h": {
       "label": "Hudson River Trading - Explore HRT",
-      "opened": false,
-      "openingDate": null
+      "opened": true,
+      "openingDate": "2026-12-12T00:00:00.000Z"
     },
     "llswtel60f": {
       "label": "Robert Bird Group - Placement Development Programme 2027",
@@ -5249,6 +5254,11 @@
       "label": "Abaco - Placement Engineer 2027",
       "opened": false,
       "openingDate": null
+    },
+    "pdotsicxow": {
+      "label": "AMETEK, Inc. - Student Placement - Electronics Engineer",
+      "opened": true,
+      "openingDate": "2026-12-15T00:00:00.000Z"
     },
     "pdvjumsh4k": {
       "label": "Caledonia Investments - 2027 Summer Internship",
@@ -6859,6 +6869,11 @@
       "label": "Amazon - Financial Analyst Intern 2027",
       "opened": true,
       "openingDate": "2026-09-22T00:00:00.000Z"
+    },
+    "v43z609wcf": {
+      "label": "AMETEK, Inc. - Student Placement - Mechanical Engineer",
+      "opened": true,
+      "openingDate": "2026-12-15T00:00:00.000Z"
     },
     "v58mraq0cs": {
       "label": "Thornton Tomasetti - Placement Engineer 2027",
