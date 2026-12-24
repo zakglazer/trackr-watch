@@ -835,6 +835,11 @@
       "opened": false,
       "openingDate": "2026-10-22T00:00:00.000Z"
     },
+    "5o4a8xt3ie": {
+      "label": "PAI Partners - Investment Group Internship | 6-months",
+      "opened": true,
+      "openingDate": "2026-12-24T00:00:00.000Z"
+    },
     "5q32pe76s8": {
       "label": "Cadence Growth Capital - Growth Equity Intern",
       "opened": false,
@@ -1367,7 +1372,7 @@
     },
     "96ao3zuftf": {
       "label": "Engelhart - AI & Agentic Platform Intern (sandwich placement year)",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-12-01T00:00:00.000Z"
     },
     "96pw8zx5fp": {
@@ -2969,6 +2974,11 @@
       "label": "Ciena - Network Engineer Intern (12 Months)",
       "opened": false,
       "openingDate": null
+    },
+    "fpf1kh8sgh": {
+      "label": "LEGO - Analytics Intern",
+      "opened": true,
+      "openingDate": "2026-12-23T00:00:00.000Z"
     },
     "fpmspl9bb5": {
       "label": "Fluor - Engineering Intern 2027",
@@ -5227,7 +5237,7 @@
     },
     "oz28ejnk7o": {
       "label": "Engelhart - Application Support Intern (sandwich placement year)",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-12-01T00:00:00.000Z"
     },
     "ozzxceu43r": {
