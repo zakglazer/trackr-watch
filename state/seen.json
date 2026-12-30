@@ -1556,9 +1556,9 @@
       "openingDate": null
     },
     "a73ml23s0t": {
-      "label": "Aspect Capital - Finance Assistant - Placement",
-      "opened": false,
-      "openingDate": null
+      "label": "Aspect Capital - MBO Assistant - Placement",
+      "opened": true,
+      "openingDate": "2026-11-23T00:00:00.000Z"
     },
     "a7krohjjf1": {
       "label": "Citi - Equity Capital Markets, Placement Analyst, 2027",
@@ -6034,6 +6034,11 @@
       "label": "Phillip 66 - IT Analyst Placement",
       "opened": false,
       "openingDate": null
+    },
+    "ra0siufh6r": {
+      "label": "Aspect Capital - Finance Assistant - Placement",
+      "opened": true,
+      "openingDate": "2026-10-30T00:00:00.000Z"
     },
     "raxklkcbqb": {
       "label": "Frontier Economics - Work Experience Programme 2027",
