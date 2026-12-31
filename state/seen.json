@@ -5577,7 +5577,7 @@
     },
     "pz7tiig074": {
       "label": "EY - Discover EY \u2013 Black Heritage in Business \u2013 2027",
-      "opened": true,
+      "opened": false,
       "openingDate": "2026-10-15T00:00:00.000Z"
     },
     "pzc3nkipwb": {
@@ -7090,6 +7090,11 @@
       "opened": false,
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
+    "vncsukqcci": {
+      "label": "Fenchurch Advisory - 2027 Female Insight Week",
+      "opened": true,
+      "openingDate": "2026-12-31T00:00:00.000Z"
+    },
     "vnsmvw62xv": {
       "label": "Red Bull Powertrains - 2027 Simulation Software Engineer Student Placement",
       "opened": false,
@@ -7822,8 +7827,8 @@
     },
     "yfy1p5nt06": {
       "label": "PJT Partners - 2027 Spring Insight Programme",
-      "opened": false,
-      "openingDate": null
+      "opened": true,
+      "openingDate": "2026-12-31T00:00:00.000Z"
     },
     "yg5tch55s1": {
       "label": "AWE - Engineering Year in Industry",
